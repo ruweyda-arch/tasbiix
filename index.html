@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         
+        h1{
+            font-size: 5em;
+            margin-left: 140px;
+            margin-top: 80px;
+        }
+
+        .bttons{
+            display: flex;
+            gap: 20px;
+        }
+
+        
+        #btnincr{
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(87, 87, 46);
+            padding: 8px 20px;
+            color: white;
+            
+        }
+
+        #btndecr{
+
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(40, 40, 64);
+            padding: 8px 20px;
+            color: white;
+            
+
+        }
+
+        #btnreset{
+
+            border: none;
+            border-radius: 5px;
+            background-color: red;
+            padding: 8px 20px;
+            color: white;
+            
+
+        }
+        
+        .lower{
+
+                           
+            margin-left: 45%;
+        
+        }
+
+        #emoji{
+            font-size: 5em;
+            
+        }
+        .emoji{
+            margin-top: 60px;
+           
+            display:block;
+            margin-left: 120px;
+            margin-bottom:8px;
+          
+            width: 55px;
+            height: 55px;
+    }
+
+
+ 
+
+
+
+
+ 
+@media (max-width: 390px  ) 
+{
+    .bttons{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .lower{
+
+         margin-right: 50%;
+         
+        
+        }
+    }
+ 
+
+   
+</style>
+
+
+</head>
+<body>
+
+    
+   
+  <div class="lower">
+
+    
+    
+    
+   <span id="emoji" class="emoji"></span>
+
+    <h1 id="counter"> 0 </h1>
+   
+     
+
+     
+
+
+    <div class="bttons">
+     <button id="btnincr">Incerement +</button>
+     <button id="btndecr">Decrement -</button>
+     <button id="btnreset">Reset</button>
+     </div>
+
+</div>
+   <script src="tasbix.js"></script>
+</body>
+</html>
